@@ -394,5 +394,29 @@
     "source": "google-trends",
     "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
     "at": "2026-10-25T10:28:41.515Z"
+  },
+  {
+    "narrativeId": "intents",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-11-29T14:50:23.761Z"
+  },
+  {
+    "narrativeId": "account-abstraction",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-11-29T14:50:25.956Z"
+  },
+  {
+    "narrativeId": "stablecoins",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-11-29T14:50:30.459Z"
+  },
+  {
+    "narrativeId": "web3-social",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-11-29T14:50:32.612Z"
   }
 ]
