@@ -418,5 +418,41 @@
     "source": "google-trends",
     "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
     "at": "2026-11-29T14:50:32.612Z"
+  },
+  {
+    "narrativeId": "defi-summer",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-12-06T14:56:53.403Z"
+  },
+  {
+    "narrativeId": "nfts",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-12-06T14:56:55.532Z"
+  },
+  {
+    "narrativeId": "gamefi",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-12-06T14:56:57.691Z"
+  },
+  {
+    "narrativeId": "metaverse",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-12-06T14:56:59.811Z"
+  },
+  {
+    "narrativeId": "l2s",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-12-06T14:57:01.915Z"
+  },
+  {
+    "narrativeId": "liquid-staking",
+    "source": "google-trends",
+    "message": "SyntaxError: Unexpected token '<', \"<html lang\"... is not valid JSON",
+    "at": "2026-12-06T14:57:04.044Z"
   }
 ]
